@@ -1,6 +1,6 @@
 # Project: Hotel Booking Cancellation Prediction
 
-> **Context:** Capstone of the Supervised Learning – Classification module of my Applied Data Science program. INN Hotels is a simulated Portuguese hotel group losing significant revenue to last-minute booking cancellations — 32.8% of all 36,275 reservations (2017-2018) were being canceled, and those slots frequently couldn't be resold in time. I was asked to build a model that flags high-risk bookings early enough for the revenue team to intervene: a tighter deposit policy, targeted reminder emails, or selective overbooking. The project demonstrates decision-tree-based classification end-to-end — building a baseline tree, then a pruned / cost-complexity-tuned tree, then a logistic regression for interpretability comparison — along with confusion-matrix reasoning and the explicit trade-off between precision and recall when the business cost of a false negative (a missed cancellation) is much higher than a false positive. I use it for any conversation about classification, imbalanced-class thinking, or turning a model into an operational workflow.
+> **Context:** Capstone of the Supervised Learning – Classification module of my Applied Data Science program. INN Hotels is a simulated Portuguese hotel group losing significant revenue to last-minute booking cancellations — 32.8% of all 36,275 reservations (2017-2018) were being canceled, and those slots frequently couldn't be resold in time. I was asked to build a model that flags high-risk bookings early enough for the revenue team to intervene: a tighter deposit policy, targeted reminder emails, or selective overbooking. The project demonstrates decision-tree-based classification end-to-end — building a baseline tree, then a pruned / cost-complexity-tuned tree, then a logistic regression for interpretability comparison — along with confusion-matrix reasoning and the explicit trade-off between precision and recall when the business cost of a false negative (a missed cancellation) is much higher than a false positive.
 
 ---
 
@@ -57,8 +57,8 @@ Built a classification model pipeline that predicts booking cancellations with a
 
 ## Links
 
-- GitHub: [link to repository if applicable]
-- Notebook: [link to full analysis notebook]
+- Notebook: [INN_Hotels.ipynb](./INN_Hotels.ipynb)
+- Follow-up comparing KNN, Naive Bayes and SVM: [INN-Hotels-Advanced-ML](https://github.com/ADESHINAAJ/INN-Hotels-Advanced-ML)
 
 ---
 
